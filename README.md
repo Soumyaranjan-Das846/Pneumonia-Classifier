@@ -4,7 +4,7 @@ A Deep Learning based web application that detects **Pneumonia** from Chest X-Ra
 
 ## 🚀 Live Demo
 
-🔗 https://YOUR-STREAMLIT-LINK.streamlit.app
+🔗 https://pneumonia-classifier-soumya.streamlit.app/
 
 ---
 
